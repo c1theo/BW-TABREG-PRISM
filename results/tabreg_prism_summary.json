@@ -1,0 +1,3711 @@
+{
+  "engine": "BW-TABREG-PRISM",
+  "date_utc": "2026-12-26",
+  "suite": "Official OpenML-CTR23 (Suite 353) Deterministic All-N<=21000 Subset",
+  "selection_rule": "All 25 official OpenML-CTR23 (Suite 353) regression datasets with N <= 21,000 instances",
+  "n_datasets": 25,
+  "n_outer_folds_total": 125,
+  "total_rows": 137468,
+  "commercial_safe_zero_tabpfn": true,
+  "mean_prism_weights": {
+    "Ridge": 0.0833,
+    "ExtraTrees": 0.1802,
+    "BW_RFF_KRR": 0.1285,
+    "MLP_PLE": 0.1777,
+    "XGBoost": 0.147,
+    "LightGBM": 0.1061,
+    "CatBoost": 0.1772
+  },
+  "target_transform_usage": {
+    "total_folds": 125,
+    "identity_folds": 104,
+    "signed_log_folds": 11,
+    "yeo_johnson_folds": 10,
+    "nonlinear_folds": 21
+  },
+  "aggregate_metrics": {
+    "Ridge": {
+      "mean_nrmse": 0.676946,
+      "median_nrmse": 0.676248,
+      "mean_r2": 0.496622,
+      "median_r2": 0.542688,
+      "mean_nmae": 0.436563,
+      "median_nmae": 0.472271
+    },
+    "ExtraTrees": {
+      "mean_nrmse": 0.499252,
+      "median_nrmse": 0.471037,
+      "mean_r2": 0.666034,
+      "median_r2": 0.778124,
+      "mean_nmae": 0.294471,
+      "median_nmae": 0.225789
+    },
+    "BW_RFF_KRR": {
+      "mean_nrmse": 0.525347,
+      "median_nrmse": 0.480607,
+      "mean_r2": 0.634341,
+      "median_r2": 0.769017,
+      "mean_nmae": 0.327939,
+      "median_nmae": 0.279639
+    },
+    "MLP_PLE": {
+      "mean_nrmse": 0.49079,
+      "median_nrmse": 0.430664,
+      "mean_r2": 0.663747,
+      "median_r2": 0.814528,
+      "mean_nmae": 0.294622,
+      "median_nmae": 0.209291
+    },
+    "XGBoost": {
+      "mean_nrmse": 0.487185,
+      "median_nrmse": 0.457897,
+      "mean_r2": 0.653819,
+      "median_r2": 0.790331,
+      "mean_nmae": 0.287109,
+      "median_nmae": 0.201226
+    },
+    "LightGBM": {
+      "mean_nrmse": 0.488767,
+      "median_nrmse": 0.445925,
+      "mean_r2": 0.661535,
+      "median_r2": 0.801151,
+      "mean_nmae": 0.291819,
+      "median_nmae": 0.202669
+    },
+    "CatBoost": {
+      "mean_nrmse": 0.477435,
+      "median_nrmse": 0.40842,
+      "mean_r2": 0.67323,
+      "median_r2": 0.833193,
+      "mean_nmae": 0.283589,
+      "median_nmae": 0.199805
+    },
+    "Abl_EqualBlend": {
+      "mean_nrmse": 0.47888,
+      "median_nrmse": 0.415695,
+      "mean_r2": 0.683881,
+      "median_r2": 0.827198,
+      "mean_nmae": 0.289748,
+      "median_nmae": 0.216239
+    },
+    "Abl_NoSpectral": {
+      "mean_nrmse": 0.449252,
+      "median_nrmse": 0.391495,
+      "mean_r2": 0.705698,
+      "median_r2": 0.846732,
+      "mean_nmae": 0.265552,
+      "median_nmae": 0.1977
+    },
+    "Abl_NoPLE": {
+      "mean_nrmse": 0.454725,
+      "median_nrmse": 0.39324,
+      "mean_r2": 0.703652,
+      "median_r2": 0.845362,
+      "mean_nmae": 0.269918,
+      "median_nmae": 0.197975
+    },
+    "Abl_NoTargetTransform": {
+      "mean_nrmse": 0.449772,
+      "median_nrmse": 0.391495,
+      "mean_r2": 0.705191,
+      "median_r2": 0.846732,
+      "mean_nmae": 0.265805,
+      "median_nmae": 0.197678
+    },
+    "BW_TABREG_PRISM": {
+      "mean_nrmse": 0.448394,
+      "median_nrmse": 0.391495,
+      "mean_r2": 0.706336,
+      "median_r2": 0.846732,
+      "mean_nmae": 0.264512,
+      "median_nmae": 0.197678
+    }
+  },
+  "friedman_nemenyi_7base_plus_prism": {
+    "nrmse": {
+      "friedman_chi2": 73.08,
+      "friedman_p": 3.516588774305372e-13,
+      "nemenyi_cd_005": 2.0999,
+      "avg_ranks": {
+        "Ridge": 6.96,
+        "ExtraTrees": 4.56,
+        "BW_RFF_KRR": 5.32,
+        "MLP_PLE": 5.24,
+        "XGBoost": 4.16,
+        "LightGBM": 4.76,
+        "CatBoost": 3.52,
+        "BW_TABREG_PRISM": 1.48
+      }
+    },
+    "r2": {
+      "friedman_chi2": 73.08,
+      "friedman_p": 3.516588774305372e-13,
+      "nemenyi_cd_005": 2.0999,
+      "avg_ranks": {
+        "Ridge": 6.96,
+        "ExtraTrees": 4.56,
+        "BW_RFF_KRR": 5.32,
+        "MLP_PLE": 5.24,
+        "XGBoost": 4.16,
+        "LightGBM": 4.76,
+        "CatBoost": 3.52,
+        "BW_TABREG_PRISM": 1.48
+      }
+    },
+    "nmae": {
+      "friedman_chi2": 68.72,
+      "friedman_p": 2.6791859241992598e-12,
+      "nemenyi_cd_005": 2.0999,
+      "avg_ranks": {
+        "Ridge": 7.08,
+        "ExtraTrees": 4.48,
+        "BW_RFF_KRR": 5.28,
+        "MLP_PLE": 5.2,
+        "XGBoost": 3.76,
+        "LightGBM": 4.8,
+        "CatBoost": 3.6,
+        "BW_TABREG_PRISM": 1.8
+      }
+    }
+  },
+  "paired_wilcoxon": {
+    "nrmse": {
+      "BW_TABREG_PRISM_vs_Ridge": {
+        "mean_gain": 0.228553,
+        "median_gain": 0.197689,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 4.172325134277344e-07
+      },
+      "BW_TABREG_PRISM_vs_ExtraTrees": {
+        "mean_gain": 0.050858,
+        "median_gain": 0.018663,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 6.556510925292969e-06
+      },
+      "BW_TABREG_PRISM_vs_BW_RFF_KRR": {
+        "mean_gain": 0.076953,
+        "median_gain": 0.07812,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 1.4901161193847656e-06
+      },
+      "BW_TABREG_PRISM_vs_MLP_PLE": {
+        "mean_gain": 0.042397,
+        "median_gain": 0.031734,
+        "wins": 24,
+        "ties": 0,
+        "losses": 1,
+        "wilcoxon_p_two_sided": 4.172325134277344e-07
+      },
+      "BW_TABREG_PRISM_vs_XGBoost": {
+        "mean_gain": 0.038791,
+        "median_gain": 0.019935,
+        "wins": 22,
+        "ties": 0,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 1.0073184967041016e-05
+      },
+      "BW_TABREG_PRISM_vs_LightGBM": {
+        "mean_gain": 0.040374,
+        "median_gain": 0.027826,
+        "wins": 25,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 5.960464477539063e-08
+      },
+      "BW_TABREG_PRISM_vs_CatBoost": {
+        "mean_gain": 0.029041,
+        "median_gain": 0.013122,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 1.9669532775878906e-06
+      },
+      "BW_TABREG_PRISM_vs_Abl_EqualBlend": {
+        "mean_gain": 0.030486,
+        "median_gain": 0.019536,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 1.4901161193847656e-06
+      },
+      "BW_TABREG_PRISM_vs_Abl_NoSpectral": {
+        "mean_gain": 0.000858,
+        "median_gain": -4e-06,
+        "wins": 10,
+        "ties": 2,
+        "losses": 13,
+        "wilcoxon_p_two_sided": 1.0
+      },
+      "BW_TABREG_PRISM_vs_Abl_NoPLE": {
+        "mean_gain": 0.006331,
+        "median_gain": 1e-06,
+        "wins": 13,
+        "ties": 0,
+        "losses": 12,
+        "wilcoxon_p_two_sided": 0.5812110253684952
+      },
+      "BW_TABREG_PRISM_vs_Abl_NoTargetTransform": {
+        "mean_gain": 0.001378,
+        "median_gain": 0.0,
+        "wins": 4,
+        "ties": 18,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 0.375
+      }
+    },
+    "r2": {
+      "BW_TABREG_PRISM_vs_Ridge": {
+        "mean_gain": 0.209714,
+        "median_gain": 0.164165,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 5.960464477539062e-07
+      },
+      "BW_TABREG_PRISM_vs_ExtraTrees": {
+        "mean_gain": 0.040302,
+        "median_gain": 0.017633,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 2.2113323211669922e-05
+      },
+      "BW_TABREG_PRISM_vs_BW_RFF_KRR": {
+        "mean_gain": 0.071995,
+        "median_gain": 0.045882,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 6.556510925292969e-06
+      },
+      "BW_TABREG_PRISM_vs_MLP_PLE": {
+        "mean_gain": 0.042589,
+        "median_gain": 0.022131,
+        "wins": 24,
+        "ties": 0,
+        "losses": 1,
+        "wilcoxon_p_two_sided": 2.562999725341797e-06
+      },
+      "BW_TABREG_PRISM_vs_XGBoost": {
+        "mean_gain": 0.052517,
+        "median_gain": 0.012523,
+        "wins": 22,
+        "ties": 0,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 1.233816146850586e-05
+      },
+      "BW_TABREG_PRISM_vs_LightGBM": {
+        "mean_gain": 0.044801,
+        "median_gain": 0.023875,
+        "wins": 25,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 5.960464477539063e-08
+      },
+      "BW_TABREG_PRISM_vs_CatBoost": {
+        "mean_gain": 0.033106,
+        "median_gain": 0.009788,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 4.172325134277344e-06
+      },
+      "BW_TABREG_PRISM_vs_Abl_EqualBlend": {
+        "mean_gain": 0.022455,
+        "median_gain": 0.016678,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 5.245208740234375e-06
+      },
+      "BW_TABREG_PRISM_vs_Abl_NoSpectral": {
+        "mean_gain": 0.000638,
+        "median_gain": -4e-06,
+        "wins": 9,
+        "ties": 3,
+        "losses": 13,
+        "wilcoxon_p_two_sided": 0.9239659309387207
+      },
+      "BW_TABREG_PRISM_vs_Abl_NoPLE": {
+        "mean_gain": 0.002684,
+        "median_gain": 1e-06,
+        "wins": 13,
+        "ties": 0,
+        "losses": 12,
+        "wilcoxon_p_two_sided": 0.5424043536186218
+      },
+      "BW_TABREG_PRISM_vs_Abl_NoTargetTransform": {
+        "mean_gain": 0.001145,
+        "median_gain": 0.0,
+        "wins": 4,
+        "ties": 18,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 0.46875
+      }
+    },
+    "nmae": {
+      "BW_TABREG_PRISM_vs_Ridge": {
+        "mean_gain": 0.172051,
+        "median_gain": 0.153628,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 1.1324882507324219e-06
+      },
+      "BW_TABREG_PRISM_vs_ExtraTrees": {
+        "mean_gain": 0.029959,
+        "median_gain": 0.009831,
+        "wins": 22,
+        "ties": 0,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 4.5418739318847656e-05
+      },
+      "BW_TABREG_PRISM_vs_BW_RFF_KRR": {
+        "mean_gain": 0.063426,
+        "median_gain": 0.051797,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 6.556510925292969e-06
+      },
+      "BW_TABREG_PRISM_vs_MLP_PLE": {
+        "mean_gain": 0.03011,
+        "median_gain": 0.021195,
+        "wins": 23,
+        "ties": 0,
+        "losses": 2,
+        "wilcoxon_p_two_sided": 8.803606033325195e-05
+      },
+      "BW_TABREG_PRISM_vs_XGBoost": {
+        "mean_gain": 0.022597,
+        "median_gain": 0.012099,
+        "wins": 18,
+        "ties": 0,
+        "losses": 7,
+        "wilcoxon_p_two_sided": 0.0009118914604187012
+      },
+      "BW_TABREG_PRISM_vs_LightGBM": {
+        "mean_gain": 0.027307,
+        "median_gain": 0.018007,
+        "wins": 25,
+        "ties": 0,
+        "losses": 0,
+        "wilcoxon_p_two_sided": 5.960464477539063e-08
+      },
+      "BW_TABREG_PRISM_vs_CatBoost": {
+        "mean_gain": 0.019077,
+        "median_gain": 0.010006,
+        "wins": 21,
+        "ties": 0,
+        "losses": 4,
+        "wilcoxon_p_two_sided": 0.0002498030662536621
+      },
+      "BW_TABREG_PRISM_vs_Abl_EqualBlend": {
+        "mean_gain": 0.025236,
+        "median_gain": 0.014643,
+        "wins": 22,
+        "ties": 0,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 1.0073184967041016e-05
+      },
+      "BW_TABREG_PRISM_vs_Abl_NoSpectral": {
+        "mean_gain": 0.00104,
+        "median_gain": 0.0,
+        "wins": 11,
+        "ties": 2,
+        "losses": 12,
+        "wilcoxon_p_two_sided": 0.481952428817749
+      },
+      "BW_TABREG_PRISM_vs_Abl_NoPLE": {
+        "mean_gain": 0.005406,
+        "median_gain": 8.2e-05,
+        "wins": 15,
+        "ties": 1,
+        "losses": 9,
+        "wilcoxon_p_two_sided": 0.4389305114746094
+      },
+      "BW_TABREG_PRISM_vs_Abl_NoTargetTransform": {
+        "mean_gain": 0.001293,
+        "median_gain": 0.0,
+        "wins": 4,
+        "ties": 18,
+        "losses": 3,
+        "wilcoxon_p_two_sided": 0.46875
+      }
+    }
+  },
+  "conformal_intervals_90": {
+    "CQR_PRISM": {
+      "mean_coverage": 0.901837,
+      "median_coverage": 0.901843,
+      "min_coverage": 0.857411,
+      "max_coverage": 0.935879,
+      "mean_nmpiw": 1.295046,
+      "mean_nwinkler": 1.810253
+    },
+    "HomoConformal_PRISM": {
+      "mean_coverage": 0.912579,
+      "median_coverage": 0.909633,
+      "min_coverage": 0.888368,
+      "max_coverage": 0.968184,
+      "mean_nmpiw": 1.192569,
+      "mean_nwinkler": 1.899828
+    },
+    "RawQuantile_LGBM": {
+      "mean_coverage": 0.77683,
+      "median_coverage": 0.790998,
+      "min_coverage": 0.647969,
+      "max_coverage": 0.922139,
+      "mean_nmpiw": 1.02861,
+      "mean_nwinkler": 2.014292
+    }
+  },
+  "conformal_wilcoxon": {
+    "CQR_vs_Homo_nwinkler": {
+      "mean_gain": 0.089575,
+      "wins": 14,
+      "ties": 0,
+      "losses": 11,
+      "wilcoxon_p_two_sided": 0.39571136236190796
+    },
+    "CQR_vs_Homo_nmpiw": {
+      "mean_gain": -0.102477,
+      "wins": 7,
+      "ties": 0,
+      "losses": 18,
+      "wilcoxon_p_two_sided": 0.02550506591796875
+    },
+    "CQR_vs_Raw_nwinkler": {
+      "mean_gain": 0.204039,
+      "wins": 22,
+      "ties": 0,
+      "losses": 3,
+      "wilcoxon_p_two_sided": 1.9669532775878906e-06
+    }
+  },
+  "op16_audits": {
+    "shuffled_target_null_controls": {
+      "44962_forest_fires": {
+        "nrmse": 1.02589,
+        "r2": -0.052451
+      },
+      "44960_energy_efficiency": {
+        "nrmse": 1.023983,
+        "r2": -0.048541
+      },
+      "44959_concrete_compressive_strength": {
+        "nrmse": 1.055844,
+        "r2": -0.114806
+      }
+    },
+    "fold_overlaps": 0
+  },
+  "per_dataset": [
+    {
+      "openml_id": 44962,
+      "name": "forest_fires",
+      "n_rows": 517,
+      "n_features": 12,
+      "n_categorical": 2,
+      "target_skew": 12.8469,
+      "fold_tt_modes": [
+        "signed_log",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.2627,
+        "ExtraTrees": 0.1403,
+        "BW_RFF_KRR": 0.1169,
+        "MLP_PLE": 0.2852,
+        "XGBoost": 0.0463,
+        "LightGBM": 0.0547,
+        "CatBoost": 0.0939
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 1.004581,
+          "rmse": 63.885527,
+          "r2": -0.009182,
+          "mae": 17.980183,
+          "nmae": 0.282733
+        },
+        "ExtraTrees": {
+          "nrmse": 1.063705,
+          "rmse": 67.645491,
+          "r2": -0.131468,
+          "mae": 19.78165,
+          "nmae": 0.31106
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 1.004638,
+          "rmse": 63.889168,
+          "r2": -0.009297,
+          "mae": 17.982392,
+          "nmae": 0.282768
+        },
+        "MLP_PLE": {
+          "nrmse": 1.007001,
+          "rmse": 64.03946,
+          "r2": -0.014051,
+          "mae": 14.662023,
+          "nmae": 0.230556
+        },
+        "XGBoost": {
+          "nrmse": 1.170712,
+          "rmse": 74.450509,
+          "r2": -0.370566,
+          "mae": 25.432866,
+          "nmae": 0.399924
+        },
+        "LightGBM": {
+          "nrmse": 1.171741,
+          "rmse": 74.515989,
+          "r2": -0.372978,
+          "mae": 27.090122,
+          "nmae": 0.425984
+        },
+        "CatBoost": {
+          "nrmse": 1.064133,
+          "rmse": 67.672703,
+          "r2": -0.132379,
+          "mae": 20.230538,
+          "nmae": 0.318119
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 1.03031,
+          "rmse": 65.521789,
+          "r2": -0.061539,
+          "mae": 18.994006,
+          "nmae": 0.298675
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 1.011705,
+          "rmse": 64.338618,
+          "r2": -0.023548,
+          "mae": 18.53742,
+          "nmae": 0.291495
+        },
+        "Abl_NoPLE": {
+          "nrmse": 1.019977,
+          "rmse": 64.864639,
+          "r2": -0.040353,
+          "mae": 19.942011,
+          "nmae": 0.313582
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 1.015152,
+          "rmse": 64.557808,
+          "r2": -0.030534,
+          "mae": 18.767287,
+          "nmae": 0.29511
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 1.015188,
+          "rmse": 64.560093,
+          "r2": -0.030607,
+          "mae": 18.761717,
+          "nmae": 0.295022
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.907157,
+          "nmpiw": 0.986795,
+          "nwinkler": 2.914133
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.897485,
+          "nmpiw": 0.825235,
+          "nwinkler": 3.236409
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.647969,
+          "nmpiw": 0.884261,
+          "nwinkler": 2.96304
+        }
+      }
+    },
+    {
+      "openml_id": 44967,
+      "name": "student_performance_por",
+      "n_rows": 649,
+      "n_features": 30,
+      "n_categorical": 17,
+      "target_skew": -0.9129,
+      "fold_tt_modes": [
+        "identity",
+        "signed_log",
+        "identity",
+        "identity",
+        "signed_log"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.088,
+        "ExtraTrees": 0.162,
+        "BW_RFF_KRR": 0.1948,
+        "MLP_PLE": 0.1545,
+        "XGBoost": 0.1883,
+        "LightGBM": 0.0944,
+        "CatBoost": 0.118
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.851793,
+          "rmse": 2.749729,
+          "r2": 0.274449,
+          "mae": 1.979892,
+          "nmae": 0.613318
+        },
+        "ExtraTrees": {
+          "nrmse": 0.837502,
+          "rmse": 2.703596,
+          "r2": 0.29859,
+          "mae": 1.968433,
+          "nmae": 0.609768
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.851525,
+          "rmse": 2.748865,
+          "r2": 0.274905,
+          "mae": 1.977994,
+          "nmae": 0.61273
+        },
+        "MLP_PLE": {
+          "nrmse": 0.918933,
+          "rmse": 2.96647,
+          "r2": 0.155561,
+          "mae": 2.119765,
+          "nmae": 0.656647
+        },
+        "XGBoost": {
+          "nrmse": 0.830769,
+          "rmse": 2.681859,
+          "r2": 0.309823,
+          "mae": 1.992596,
+          "nmae": 0.617253
+        },
+        "LightGBM": {
+          "nrmse": 0.84783,
+          "rmse": 2.736938,
+          "r2": 0.281183,
+          "mae": 2.032446,
+          "nmae": 0.629598
+        },
+        "CatBoost": {
+          "nrmse": 0.827124,
+          "rmse": 2.670093,
+          "r2": 0.315866,
+          "mae": 1.947771,
+          "nmae": 0.603367
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.823169,
+          "rmse": 2.657325,
+          "r2": 0.322394,
+          "mae": 1.927755,
+          "nmae": 0.597167
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.830763,
+          "rmse": 2.681841,
+          "r2": 0.309833,
+          "mae": 1.952562,
+          "nmae": 0.604852
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.817409,
+          "rmse": 2.638733,
+          "r2": 0.331842,
+          "mae": 1.926638,
+          "nmae": 0.596821
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.838482,
+          "rmse": 2.706759,
+          "r2": 0.296948,
+          "mae": 1.970803,
+          "nmae": 0.610502
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.83169,
+          "rmse": 2.684833,
+          "r2": 0.308292,
+          "mae": 1.953539,
+          "nmae": 0.605154
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.904468,
+          "nmpiw": 3.020553,
+          "nwinkler": 3.690227
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.912173,
+          "nmpiw": 2.531034,
+          "nwinkler": 3.819232
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.653313,
+          "nmpiw": 1.426557,
+          "nwinkler": 4.610787
+        }
+      }
+    },
+    {
+      "openml_id": 44960,
+      "name": "energy_efficiency",
+      "n_rows": 768,
+      "n_features": 8,
+      "n_categorical": 0,
+      "target_skew": 0.3604,
+      "fold_tt_modes": [
+        "identity",
+        "yeo_johnson",
+        "yeo_johnson",
+        "yeo_johnson",
+        "yeo_johnson"
+      ],
+      "dominant_tt_mode": "yeo_johnson",
+      "mean_weights": {
+        "Ridge": 0.0,
+        "ExtraTrees": 0.013,
+        "BW_RFF_KRR": 0.0823,
+        "MLP_PLE": 0.1785,
+        "XGBoost": 0.0755,
+        "LightGBM": 0.0,
+        "CatBoost": 0.6508
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.284464,
+          "rmse": 2.868433,
+          "r2": 0.91908,
+          "mae": 1.990835,
+          "nmae": 0.197432
+        },
+        "ExtraTrees": {
+          "nrmse": 0.046529,
+          "rmse": 0.469181,
+          "r2": 0.997835,
+          "mae": 0.319108,
+          "nmae": 0.031646
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.051446,
+          "rmse": 0.518764,
+          "r2": 0.997353,
+          "mae": 0.366339,
+          "nmae": 0.03633
+        },
+        "MLP_PLE": {
+          "nrmse": 0.059389,
+          "rmse": 0.598853,
+          "r2": 0.996473,
+          "mae": 0.419832,
+          "nmae": 0.041635
+        },
+        "XGBoost": {
+          "nrmse": 0.035024,
+          "rmse": 0.353172,
+          "r2": 0.998773,
+          "mae": 0.23625,
+          "nmae": 0.023429
+        },
+        "LightGBM": {
+          "nrmse": 0.043079,
+          "rmse": 0.434391,
+          "r2": 0.998144,
+          "mae": 0.289649,
+          "nmae": 0.028725
+        },
+        "CatBoost": {
+          "nrmse": 0.03342,
+          "rmse": 0.336997,
+          "r2": 0.998883,
+          "mae": 0.226051,
+          "nmae": 0.022418
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.057935,
+          "rmse": 0.584196,
+          "r2": 0.996644,
+          "mae": 0.404919,
+          "nmae": 0.040156
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.036176,
+          "rmse": 0.364784,
+          "r2": 0.998691,
+          "mae": 0.252681,
+          "nmae": 0.025059
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.034768,
+          "rmse": 0.350585,
+          "r2": 0.998791,
+          "mae": 0.23862,
+          "nmae": 0.023664
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.033657,
+          "rmse": 0.339389,
+          "r2": 0.998867,
+          "mae": 0.236087,
+          "nmae": 0.023413
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.036937,
+          "rmse": 0.372459,
+          "r2": 0.998636,
+          "mae": 0.257266,
+          "nmae": 0.025513
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.895833,
+          "nmpiw": 0.229219,
+          "nwinkler": 0.255783
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.929688,
+          "nmpiw": 0.138373,
+          "nwinkler": 0.178006
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.75651,
+          "nmpiw": 0.245549,
+          "nwinkler": 0.325453
+        }
+      }
+    },
+    {
+      "openml_id": 44994,
+      "name": "cars",
+      "n_rows": 804,
+      "n_features": 17,
+      "n_categorical": 0,
+      "target_skew": 1.5758,
+      "fold_tt_modes": [
+        "yeo_johnson",
+        "yeo_johnson",
+        "yeo_johnson",
+        "yeo_johnson",
+        "yeo_johnson"
+      ],
+      "dominant_tt_mode": "yeo_johnson",
+      "mean_weights": {
+        "Ridge": 0.1026,
+        "ExtraTrees": 0.3291,
+        "BW_RFF_KRR": 0.2547,
+        "MLP_PLE": 0.1727,
+        "XGBoost": 0.0665,
+        "LightGBM": 0.0109,
+        "CatBoost": 0.0636
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.337251,
+          "rmse": 3331.600924,
+          "r2": 0.886262,
+          "mae": 2163.253968,
+          "nmae": 0.218982
+        },
+        "ExtraTrees": {
+          "nrmse": 0.223389,
+          "rmse": 2206.793373,
+          "r2": 0.950097,
+          "mae": 1507.657241,
+          "nmae": 0.152617
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.247873,
+          "rmse": 2448.661952,
+          "r2": 0.938559,
+          "mae": 1550.065345,
+          "nmae": 0.15691
+        },
+        "MLP_PLE": {
+          "nrmse": 0.236819,
+          "rmse": 2339.462197,
+          "r2": 0.943917,
+          "mae": 1627.252649,
+          "nmae": 0.164723
+        },
+        "XGBoost": {
+          "nrmse": 0.229574,
+          "rmse": 2267.895424,
+          "r2": 0.947296,
+          "mae": 1549.686542,
+          "nmae": 0.156871
+        },
+        "LightGBM": {
+          "nrmse": 0.230549,
+          "rmse": 2277.521726,
+          "r2": 0.946847,
+          "mae": 1606.809579,
+          "nmae": 0.162654
+        },
+        "CatBoost": {
+          "nrmse": 0.220625,
+          "rmse": 2179.48572,
+          "r2": 0.951325,
+          "mae": 1511.001111,
+          "nmae": 0.152955
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.212001,
+          "rmse": 2094.2932,
+          "r2": 0.955056,
+          "mae": 1448.841823,
+          "nmae": 0.146663
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.208387,
+          "rmse": 2058.592121,
+          "r2": 0.956575,
+          "mae": 1440.671457,
+          "nmae": 0.145836
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.21197,
+          "rmse": 2093.988308,
+          "r2": 0.955069,
+          "mae": 1432.217242,
+          "nmae": 0.14498
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.205322,
+          "rmse": 2028.318169,
+          "r2": 0.957843,
+          "mae": 1418.570425,
+          "nmae": 0.143599
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.209639,
+          "rmse": 2070.965463,
+          "r2": 0.956051,
+          "mae": 1433.780098,
+          "nmae": 0.145138
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.906716,
+          "nmpiw": 0.874756,
+          "nwinkler": 0.97281
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.914179,
+          "nmpiw": 0.715378,
+          "nwinkler": 1.038512
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.727612,
+          "nmpiw": 0.55906,
+          "nwinkler": 1.007325
+        }
+      }
+    },
+    {
+      "openml_id": 44970,
+      "name": "QSAR_fish_toxicity",
+      "n_rows": 908,
+      "n_features": 6,
+      "n_categorical": 0,
+      "target_skew": 0.2521,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0337,
+        "ExtraTrees": 0.2493,
+        "BW_RFF_KRR": 0.2635,
+        "MLP_PLE": 0.0,
+        "XGBoost": 0.1586,
+        "LightGBM": 0.1131,
+        "CatBoost": 0.1818
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.654384,
+          "rmse": 0.952061,
+          "r2": 0.571781,
+          "mae": 0.695744,
+          "nmae": 0.478208
+        },
+        "ExtraTrees": {
+          "nrmse": 0.60354,
+          "rmse": 0.878089,
+          "r2": 0.635739,
+          "mae": 0.62041,
+          "nmae": 0.426429
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.603652,
+          "rmse": 0.878251,
+          "r2": 0.635604,
+          "mae": 0.631475,
+          "nmae": 0.434034
+        },
+        "MLP_PLE": {
+          "nrmse": 0.643447,
+          "rmse": 0.936149,
+          "r2": 0.585976,
+          "mae": 0.662831,
+          "nmae": 0.455587
+        },
+        "XGBoost": {
+          "nrmse": 0.636314,
+          "rmse": 0.925771,
+          "r2": 0.595105,
+          "mae": 0.651725,
+          "nmae": 0.447953
+        },
+        "LightGBM": {
+          "nrmse": 0.645208,
+          "rmse": 0.938711,
+          "r2": 0.583707,
+          "mae": 0.667527,
+          "nmae": 0.458814
+        },
+        "CatBoost": {
+          "nrmse": 0.611629,
+          "rmse": 0.889858,
+          "r2": 0.625909,
+          "mae": 0.628728,
+          "nmae": 0.432146
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.600222,
+          "rmse": 0.873261,
+          "r2": 0.639733,
+          "mae": 0.618722,
+          "nmae": 0.425268
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.603702,
+          "rmse": 0.878324,
+          "r2": 0.635544,
+          "mae": 0.620236,
+          "nmae": 0.426309
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.60082,
+          "rmse": 0.874131,
+          "r2": 0.639015,
+          "mae": 0.618548,
+          "nmae": 0.425149
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.600465,
+          "rmse": 0.873615,
+          "r2": 0.639441,
+          "mae": 0.617378,
+          "nmae": 0.424345
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.600465,
+          "rmse": 0.873615,
+          "r2": 0.639441,
+          "mae": 0.617378,
+          "nmae": 0.424345
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.897577,
+          "nmpiw": 2.132503,
+          "nwinkler": 2.754388
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.904185,
+          "nmpiw": 1.937592,
+          "nwinkler": 2.852335
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.679515,
+          "nmpiw": 1.173341,
+          "nwinkler": 3.25891
+        }
+      }
+    },
+    {
+      "openml_id": 44959,
+      "name": "concrete_compressive_strength",
+      "n_rows": 1030,
+      "n_features": 8,
+      "n_categorical": 0,
+      "target_skew": 0.4169,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0262,
+        "ExtraTrees": 0.0166,
+        "BW_RFF_KRR": 0.0554,
+        "MLP_PLE": 0.0576,
+        "XGBoost": 0.2095,
+        "LightGBM": 0.2849,
+        "CatBoost": 0.3499
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.628225,
+          "rmse": 10.489828,
+          "r2": 0.605333,
+          "mae": 8.303848,
+          "nmae": 0.497309
+        },
+        "ExtraTrees": {
+          "nrmse": 0.305892,
+          "rmse": 5.107658,
+          "r2": 0.90643,
+          "mae": 3.499955,
+          "nmae": 0.209609
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.336298,
+          "rmse": 5.615358,
+          "r2": 0.886904,
+          "mae": 4.01259,
+          "nmae": 0.24031
+        },
+        "MLP_PLE": {
+          "nrmse": 0.295585,
+          "rmse": 4.935548,
+          "r2": 0.91263,
+          "mae": 3.494657,
+          "nmae": 0.209291
+        },
+        "XGBoost": {
+          "nrmse": 0.248389,
+          "rmse": 4.147486,
+          "r2": 0.938303,
+          "mae": 2.674338,
+          "nmae": 0.160163
+        },
+        "LightGBM": {
+          "nrmse": 0.25047,
+          "rmse": 4.182244,
+          "r2": 0.937265,
+          "mae": 2.722386,
+          "nmae": 0.163041
+        },
+        "CatBoost": {
+          "nrmse": 0.245684,
+          "rmse": 4.102331,
+          "r2": 0.939639,
+          "mae": 2.690396,
+          "nmae": 0.161125
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.270884,
+          "rmse": 4.523102,
+          "r2": 0.926622,
+          "mae": 3.13031,
+          "nmae": 0.187471
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.243679,
+          "rmse": 4.068844,
+          "r2": 0.940621,
+          "mae": 2.65199,
+          "nmae": 0.158825
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.24309,
+          "rmse": 4.059011,
+          "r2": 0.940907,
+          "mae": 2.632592,
+          "nmae": 0.157663
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.243597,
+          "rmse": 4.067483,
+          "r2": 0.94066,
+          "mae": 2.652113,
+          "nmae": 0.158832
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.243597,
+          "rmse": 4.067483,
+          "r2": 0.94066,
+          "mae": 2.652113,
+          "nmae": 0.158832
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.906796,
+          "nmpiw": 1.114467,
+          "nwinkler": 1.450693
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.92233,
+          "nmpiw": 0.840202,
+          "nwinkler": 1.194911
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.71068,
+          "nmpiw": 0.7344,
+          "nwinkler": 1.607261
+        }
+      }
+    },
+    {
+      "openml_id": 44965,
+      "name": "geographical_origin_of_music",
+      "n_rows": 1059,
+      "n_features": 116,
+      "n_categorical": 0,
+      "target_skew": -0.991,
+      "fold_tt_modes": [
+        "yeo_johnson",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0035,
+        "ExtraTrees": 0.5049,
+        "BW_RFF_KRR": 0.0025,
+        "MLP_PLE": 0.026,
+        "XGBoost": 0.112,
+        "LightGBM": 0.0886,
+        "CatBoost": 0.2624
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.89122,
+          "rmse": 16.443641,
+          "r2": 0.205727,
+          "mae": 12.87202,
+          "nmae": 0.697643
+        },
+        "ExtraTrees": {
+          "nrmse": 0.826781,
+          "rmse": 15.2547,
+          "r2": 0.316433,
+          "mae": 11.455184,
+          "nmae": 0.620853
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.88736,
+          "rmse": 16.372428,
+          "r2": 0.212592,
+          "mae": 12.71789,
+          "nmae": 0.68929
+        },
+        "MLP_PLE": {
+          "nrmse": 0.910808,
+          "rmse": 16.805062,
+          "r2": 0.170428,
+          "mae": 12.727513,
+          "nmae": 0.689811
+        },
+        "XGBoost": {
+          "nrmse": 0.838465,
+          "rmse": 15.470285,
+          "r2": 0.296976,
+          "mae": 11.392549,
+          "nmae": 0.617458
+        },
+        "LightGBM": {
+          "nrmse": 0.853929,
+          "rmse": 15.755595,
+          "r2": 0.270806,
+          "mae": 11.593665,
+          "nmae": 0.628359
+        },
+        "CatBoost": {
+          "nrmse": 0.831984,
+          "rmse": 15.350701,
+          "r2": 0.307802,
+          "mae": 11.365435,
+          "nmae": 0.615989
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.838134,
+          "rmse": 15.464173,
+          "r2": 0.297531,
+          "mae": 11.732883,
+          "nmae": 0.635904
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.818826,
+          "rmse": 15.107919,
+          "r2": 0.329524,
+          "mae": 11.163696,
+          "nmae": 0.605055
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.818443,
+          "rmse": 15.100865,
+          "r2": 0.33015,
+          "mae": 11.148209,
+          "nmae": 0.604216
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.818938,
+          "rmse": 15.109993,
+          "r2": 0.32934,
+          "mae": 11.159473,
+          "nmae": 0.604826
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.818862,
+          "rmse": 15.108581,
+          "r2": 0.329466,
+          "mae": 11.165189,
+          "nmae": 0.605136
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.909348,
+          "nmpiw": 2.790192,
+          "nwinkler": 3.644201
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.906516,
+          "nmpiw": 2.677353,
+          "nwinkler": 3.770908
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.712937,
+          "nmpiw": 1.844267,
+          "nwinkler": 4.015847
+        }
+      }
+    },
+    {
+      "openml_id": 44966,
+      "name": "solar_flare",
+      "n_rows": 1066,
+      "n_features": 10,
+      "n_categorical": 8,
+      "target_skew": 3.9529,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.4664,
+        "ExtraTrees": 0.0,
+        "BW_RFF_KRR": 0.3553,
+        "MLP_PLE": 0.1546,
+        "XGBoost": 0.0,
+        "LightGBM": 0.0236,
+        "CatBoost": 0.0
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.937111,
+          "rmse": 0.782855,
+          "r2": 0.121823,
+          "mae": 0.421004,
+          "nmae": 0.50396
+        },
+        "ExtraTrees": {
+          "nrmse": 1.055961,
+          "rmse": 0.882141,
+          "r2": -0.115053,
+          "mae": 0.443726,
+          "nmae": 0.531159
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.936608,
+          "rmse": 0.782435,
+          "r2": 0.122765,
+          "mae": 0.421792,
+          "nmae": 0.504903
+        },
+        "MLP_PLE": {
+          "nrmse": 0.96187,
+          "rmse": 0.803539,
+          "r2": 0.074806,
+          "mae": 0.429699,
+          "nmae": 0.514368
+        },
+        "XGBoost": {
+          "nrmse": 1.152408,
+          "rmse": 0.962713,
+          "r2": -0.328044,
+          "mae": 0.482993,
+          "nmae": 0.578164
+        },
+        "LightGBM": {
+          "nrmse": 1.015058,
+          "rmse": 0.847971,
+          "r2": -0.030342,
+          "mae": 0.443699,
+          "nmae": 0.531127
+        },
+        "CatBoost": {
+          "nrmse": 1.103833,
+          "rmse": 0.922134,
+          "r2": -0.218448,
+          "mae": 0.466756,
+          "nmae": 0.558727
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.999066,
+          "rmse": 0.834612,
+          "r2": 0.001868,
+          "mae": 0.43606,
+          "nmae": 0.521983
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.940385,
+          "rmse": 0.78559,
+          "r2": 0.115676,
+          "mae": 0.429462,
+          "nmae": 0.514085
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.937899,
+          "rmse": 0.783513,
+          "r2": 0.120346,
+          "mae": 0.420945,
+          "nmae": 0.50389
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.939216,
+          "rmse": 0.784614,
+          "r2": 0.117873,
+          "mae": 0.428992,
+          "nmae": 0.513521
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.939216,
+          "rmse": 0.784614,
+          "r2": 0.117873,
+          "mae": 0.428992,
+          "nmae": 0.513521
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.857411,
+          "nmpiw": 1.641464,
+          "nwinkler": 3.379113
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.888368,
+          "nmpiw": 2.220502,
+          "nwinkler": 4.597774
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.922139,
+          "nmpiw": 1.582716,
+          "nwinkler": 3.364207
+        }
+      }
+    },
+    {
+      "openml_id": 44987,
+      "name": "socmob",
+      "n_rows": 1156,
+      "n_features": 5,
+      "n_categorical": 4,
+      "target_skew": 4.435,
+      "fold_tt_modes": [
+        "signed_log",
+        "signed_log",
+        "signed_log",
+        "signed_log",
+        "signed_log"
+      ],
+      "dominant_tt_mode": "signed_log",
+      "mean_weights": {
+        "Ridge": 0.0613,
+        "ExtraTrees": 0.0296,
+        "BW_RFF_KRR": 0.0729,
+        "MLP_PLE": 0.0749,
+        "XGBoost": 0.12,
+        "LightGBM": 0.1048,
+        "CatBoost": 0.5364
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.840603,
+          "rmse": 34.452871,
+          "r2": 0.293387,
+          "mae": 11.111497,
+          "nmae": 0.271105
+        },
+        "ExtraTrees": {
+          "nrmse": 0.407042,
+          "rmse": 16.682991,
+          "r2": 0.834317,
+          "mae": 5.818812,
+          "nmae": 0.141971
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.421261,
+          "rmse": 17.265745,
+          "r2": 0.82254,
+          "mae": 6.978837,
+          "nmae": 0.170274
+        },
+        "MLP_PLE": {
+          "nrmse": 0.326807,
+          "rmse": 13.394489,
+          "r2": 0.893197,
+          "mae": 5.51958,
+          "nmae": 0.13467
+        },
+        "XGBoost": {
+          "nrmse": 0.290478,
+          "rmse": 11.905524,
+          "r2": 0.915622,
+          "mae": 4.666749,
+          "nmae": 0.113862
+        },
+        "LightGBM": {
+          "nrmse": 0.358159,
+          "rmse": 14.679472,
+          "r2": 0.871722,
+          "mae": 5.23281,
+          "nmae": 0.127673
+        },
+        "CatBoost": {
+          "nrmse": 0.308202,
+          "rmse": 12.631936,
+          "r2": 0.905012,
+          "mae": 4.471701,
+          "nmae": 0.109103
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.303193,
+          "rmse": 12.426655,
+          "r2": 0.908074,
+          "mae": 5.051665,
+          "nmae": 0.123254
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.292983,
+          "rmse": 12.008172,
+          "r2": 0.914161,
+          "mae": 4.816951,
+          "nmae": 0.117527
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.300972,
+          "rmse": 12.335605,
+          "r2": 0.909416,
+          "mae": 4.888607,
+          "nmae": 0.119275
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.329715,
+          "rmse": 13.513668,
+          "r2": 0.891288,
+          "mae": 5.935914,
+          "nmae": 0.144828
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.29983,
+          "rmse": 12.288813,
+          "r2": 0.910102,
+          "mae": 4.855903,
+          "nmae": 0.118477
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.913495,
+          "nmpiw": 0.809887,
+          "nwinkler": 0.970546
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.913495,
+          "nmpiw": 0.628703,
+          "nwinkler": 1.414085
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.734429,
+          "nmpiw": 0.635268,
+          "nwinkler": 1.120735
+        }
+      }
+    },
+    {
+      "openml_id": 41021,
+      "name": "Moneyball",
+      "n_rows": 1232,
+      "n_features": 14,
+      "n_categorical": 6,
+      "target_skew": 0.1745,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.5812,
+        "ExtraTrees": 0.0082,
+        "BW_RFF_KRR": 0.1636,
+        "MLP_PLE": 0.0208,
+        "XGBoost": 0.0317,
+        "LightGBM": 0.129,
+        "CatBoost": 0.0655
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.233464,
+          "rmse": 21.361315,
+          "r2": 0.945494,
+          "mae": 16.906164,
+          "nmae": 0.184773
+        },
+        "ExtraTrees": {
+          "nrmse": 0.26925,
+          "rmse": 24.635581,
+          "r2": 0.927505,
+          "mae": 19.437333,
+          "nmae": 0.212437
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.233311,
+          "rmse": 21.347309,
+          "r2": 0.945566,
+          "mae": 16.800119,
+          "nmae": 0.183614
+        },
+        "MLP_PLE": {
+          "nrmse": 0.253286,
+          "rmse": 23.174925,
+          "r2": 0.935846,
+          "mae": 18.298602,
+          "nmae": 0.199991
+        },
+        "XGBoost": {
+          "nrmse": 0.256926,
+          "rmse": 23.507994,
+          "r2": 0.933989,
+          "mae": 18.411616,
+          "nmae": 0.201226
+        },
+        "LightGBM": {
+          "nrmse": 0.256072,
+          "rmse": 23.429812,
+          "r2": 0.934427,
+          "mae": 18.543667,
+          "nmae": 0.202669
+        },
+        "CatBoost": {
+          "nrmse": 0.244976,
+          "rmse": 22.41456,
+          "r2": 0.939987,
+          "mae": 17.673983,
+          "nmae": 0.193164
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.236165,
+          "rmse": 21.608383,
+          "r2": 0.944226,
+          "mae": 17.029926,
+          "nmae": 0.186125
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.23123,
+          "rmse": 21.156923,
+          "r2": 0.946532,
+          "mae": 16.706773,
+          "nmae": 0.182593
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.231036,
+          "rmse": 21.13915,
+          "r2": 0.946622,
+          "mae": 16.683243,
+          "nmae": 0.182336
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.231109,
+          "rmse": 21.145817,
+          "r2": 0.946589,
+          "mae": 16.676006,
+          "nmae": 0.182257
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.231109,
+          "rmse": 21.145817,
+          "r2": 0.946589,
+          "mae": 16.676006,
+          "nmae": 0.182257
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.886364,
+          "nmpiw": 0.997013,
+          "nwinkler": 1.268671
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.905844,
+          "nmpiw": 0.771882,
+          "nwinkler": 0.976755
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.718344,
+          "nmpiw": 0.555591,
+          "nwinkler": 1.385185
+        }
+      }
+    },
+    {
+      "openml_id": 44957,
+      "name": "airfoil_self_noise",
+      "n_rows": 1503,
+      "n_features": 5,
+      "n_categorical": 0,
+      "target_skew": -0.419,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0,
+        "ExtraTrees": 0.0008,
+        "BW_RFF_KRR": 0.0023,
+        "MLP_PLE": 0.5314,
+        "XGBoost": 0.214,
+        "LightGBM": 0.0506,
+        "CatBoost": 0.2008
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.696126,
+          "rmse": 4.800734,
+          "r2": 0.515409,
+          "mae": 3.718257,
+          "nmae": 0.539162
+        },
+        "ExtraTrees": {
+          "nrmse": 0.288147,
+          "rmse": 1.987168,
+          "r2": 0.916971,
+          "mae": 1.43075,
+          "nmae": 0.207465
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.327912,
+          "rmse": 2.261398,
+          "r2": 0.892474,
+          "mae": 1.652671,
+          "nmae": 0.239644
+        },
+        "MLP_PLE": {
+          "nrmse": 0.214871,
+          "rmse": 1.481825,
+          "r2": 0.953831,
+          "mae": 1.068126,
+          "nmae": 0.154883
+        },
+        "XGBoost": {
+          "nrmse": 0.228736,
+          "rmse": 1.577443,
+          "r2": 0.94768,
+          "mae": 1.073453,
+          "nmae": 0.155655
+        },
+        "LightGBM": {
+          "nrmse": 0.247153,
+          "rmse": 1.704458,
+          "r2": 0.938915,
+          "mae": 1.144505,
+          "nmae": 0.165958
+        },
+        "CatBoost": {
+          "nrmse": 0.228548,
+          "rmse": 1.576149,
+          "r2": 0.947766,
+          "mae": 1.106027,
+          "nmae": 0.160378
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.255066,
+          "rmse": 1.75903,
+          "r2": 0.934941,
+          "mae": 1.26947,
+          "nmae": 0.184078
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.205451,
+          "rmse": 1.416861,
+          "r2": 0.95779,
+          "mae": 0.991519,
+          "nmae": 0.143774
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.225451,
+          "rmse": 1.554794,
+          "r2": 0.949172,
+          "mae": 1.071657,
+          "nmae": 0.155394
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.205677,
+          "rmse": 1.418424,
+          "r2": 0.957697,
+          "mae": 0.993875,
+          "nmae": 0.144116
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.205677,
+          "rmse": 1.418424,
+          "r2": 0.957697,
+          "mae": 0.993875,
+          "nmae": 0.144116
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.900865,
+          "nmpiw": 0.941511,
+          "nwinkler": 1.156303
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.925482,
+          "nmpiw": 0.744436,
+          "nwinkler": 0.996845
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.72322,
+          "nmpiw": 0.723316,
+          "nwinkler": 1.360402
+        }
+      }
+    },
+    {
+      "openml_id": 44972,
+      "name": "red_wine",
+      "n_rows": 1599,
+      "n_features": 11,
+      "n_categorical": 0,
+      "target_skew": 0.2178,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0558,
+        "ExtraTrees": 0.6805,
+        "BW_RFF_KRR": 0.022,
+        "MLP_PLE": 0.0321,
+        "XGBoost": 0.1658,
+        "LightGBM": 0.0348,
+        "CatBoost": 0.009
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.806784,
+          "rmse": 0.65133,
+          "r2": 0.3491,
+          "mae": 0.504471,
+          "nmae": 0.624874
+        },
+        "ExtraTrees": {
+          "nrmse": 0.69752,
+          "rmse": 0.563119,
+          "r2": 0.513467,
+          "mae": 0.401206,
+          "nmae": 0.496963
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.783609,
+          "rmse": 0.632621,
+          "r2": 0.385957,
+          "mae": 0.487304,
+          "nmae": 0.603609
+        },
+        "MLP_PLE": {
+          "nrmse": 0.788877,
+          "rmse": 0.636874,
+          "r2": 0.377673,
+          "mae": 0.496589,
+          "nmae": 0.615111
+        },
+        "XGBoost": {
+          "nrmse": 0.706884,
+          "rmse": 0.570679,
+          "r2": 0.500315,
+          "mae": 0.393398,
+          "nmae": 0.487291
+        },
+        "LightGBM": {
+          "nrmse": 0.722998,
+          "rmse": 0.583689,
+          "r2": 0.477274,
+          "mae": 0.408006,
+          "nmae": 0.505385
+        },
+        "CatBoost": {
+          "nrmse": 0.723161,
+          "rmse": 0.58382,
+          "r2": 0.477039,
+          "mae": 0.429412,
+          "nmae": 0.5319
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.713517,
+          "rmse": 0.576034,
+          "r2": 0.490894,
+          "mae": 0.432003,
+          "nmae": 0.535109
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.697912,
+          "rmse": 0.563436,
+          "r2": 0.512919,
+          "mae": 0.406114,
+          "nmae": 0.503041
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.697551,
+          "rmse": 0.563144,
+          "r2": 0.513423,
+          "mae": 0.405057,
+          "nmae": 0.501732
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.69797,
+          "rmse": 0.563483,
+          "r2": 0.512838,
+          "mae": 0.406169,
+          "nmae": 0.50311
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.69797,
+          "rmse": 0.563483,
+          "r2": 0.512838,
+          "mae": 0.406169,
+          "nmae": 0.50311
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.893684,
+          "nmpiw": 2.148036,
+          "nwinkler": 3.145888
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.910569,
+          "nmpiw": 2.445657,
+          "nwinkler": 3.260673
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.774234,
+          "nmpiw": 1.719393,
+          "nwinkler": 3.277543
+        }
+      }
+    },
+    {
+      "openml_id": 44958,
+      "name": "auction_verification",
+      "n_rows": 2043,
+      "n_features": 7,
+      "n_categorical": 2,
+      "target_skew": 1.5034,
+      "fold_tt_modes": [
+        "identity",
+        "signed_log",
+        "signed_log",
+        "signed_log",
+        "identity"
+      ],
+      "dominant_tt_mode": "signed_log",
+      "mean_weights": {
+        "Ridge": 0.0,
+        "ExtraTrees": 0.0,
+        "BW_RFF_KRR": 0.0,
+        "MLP_PLE": 0.0,
+        "XGBoost": 0.7917,
+        "LightGBM": 0.0,
+        "CatBoost": 0.2083
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.587323,
+          "rmse": 6092.21776,
+          "r2": 0.655051,
+          "mae": 4488.787462,
+          "nmae": 0.432744
+        },
+        "ExtraTrees": {
+          "nrmse": 0.181662,
+          "rmse": 1884.351439,
+          "r2": 0.966999,
+          "mae": 783.770656,
+          "nmae": 0.07556
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.265705,
+          "rmse": 2756.119622,
+          "r2": 0.929401,
+          "mae": 1458.949758,
+          "nmae": 0.140651
+        },
+        "MLP_PLE": {
+          "nrmse": 0.15375,
+          "rmse": 1594.821956,
+          "r2": 0.976361,
+          "mae": 856.761207,
+          "nmae": 0.082596
+        },
+        "XGBoost": {
+          "nrmse": 0.038855,
+          "rmse": 403.040191,
+          "r2": 0.99849,
+          "mae": 219.587729,
+          "nmae": 0.021169
+        },
+        "LightGBM": {
+          "nrmse": 0.093706,
+          "rmse": 972.000526,
+          "r2": 0.991219,
+          "mae": 484.341072,
+          "nmae": 0.046693
+        },
+        "CatBoost": {
+          "nrmse": 0.049104,
+          "rmse": 509.345063,
+          "r2": 0.997589,
+          "mae": 291.130096,
+          "nmae": 0.028067
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.147345,
+          "rmse": 1528.386582,
+          "r2": 0.978289,
+          "mae": 945.284779,
+          "nmae": 0.091131
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.038836,
+          "rmse": 402.842092,
+          "r2": 0.998492,
+          "mae": 229.440004,
+          "nmae": 0.022119
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.038758,
+          "rmse": 402.032396,
+          "r2": 0.998498,
+          "mae": 234.29019,
+          "nmae": 0.022587
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.044158,
+          "rmse": 458.041498,
+          "r2": 0.99805,
+          "mae": 275.872875,
+          "nmae": 0.026596
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.038834,
+          "rmse": 402.816538,
+          "r2": 0.998492,
+          "mae": 229.41388,
+          "nmae": 0.022117
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.935879,
+          "nmpiw": 0.226725,
+          "nwinkler": 0.249418
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.968184,
+          "nmpiw": 0.20472,
+          "nwinkler": 0.233472
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.826725,
+          "nmpiw": 0.406749,
+          "nwinkler": 0.477561
+        }
+      }
+    },
+    {
+      "openml_id": 45402,
+      "name": "space_ga",
+      "n_rows": 3107,
+      "n_features": 6,
+      "n_categorical": 0,
+      "target_skew": -1.0202,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.155,
+        "ExtraTrees": 0.0,
+        "BW_RFF_KRR": 0.4172,
+        "MLP_PLE": 0.0473,
+        "XGBoost": 0.1381,
+        "LightGBM": 0.2315,
+        "CatBoost": 0.0109
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.640385,
+          "rmse": 0.126812,
+          "r2": 0.589907,
+          "mae": 0.096218,
+          "nmae": 0.48589
+        },
+        "ExtraTrees": {
+          "nrmse": 0.604971,
+          "rmse": 0.119799,
+          "r2": 0.634011,
+          "mae": 0.082744,
+          "nmae": 0.41785
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.514831,
+          "rmse": 0.101949,
+          "r2": 0.734949,
+          "mae": 0.075886,
+          "nmae": 0.383216
+        },
+        "MLP_PLE": {
+          "nrmse": 0.556622,
+          "rmse": 0.110225,
+          "r2": 0.690172,
+          "mae": 0.078836,
+          "nmae": 0.398112
+        },
+        "XGBoost": {
+          "nrmse": 0.550421,
+          "rmse": 0.108997,
+          "r2": 0.697037,
+          "mae": 0.07623,
+          "nmae": 0.384951
+        },
+        "LightGBM": {
+          "nrmse": 0.540706,
+          "rmse": 0.107073,
+          "r2": 0.707637,
+          "mae": 0.075923,
+          "nmae": 0.383403
+        },
+        "CatBoost": {
+          "nrmse": 0.554479,
+          "rmse": 0.1098,
+          "r2": 0.692553,
+          "mae": 0.077311,
+          "nmae": 0.390412
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.520481,
+          "rmse": 0.103068,
+          "r2": 0.7291,
+          "mae": 0.073394,
+          "nmae": 0.370633
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.520223,
+          "rmse": 0.103017,
+          "r2": 0.729368,
+          "mae": 0.074135,
+          "nmae": 0.374372
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.504519,
+          "rmse": 0.099907,
+          "r2": 0.745461,
+          "mae": 0.072387,
+          "nmae": 0.365546
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.504204,
+          "rmse": 0.099845,
+          "r2": 0.745778,
+          "mae": 0.072357,
+          "nmae": 0.365396
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.504204,
+          "rmse": 0.099845,
+          "r2": 0.745778,
+          "mae": 0.072357,
+          "nmae": 0.365396
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.904409,
+          "nmpiw": 1.829702,
+          "nwinkler": 2.425445
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.905375,
+          "nmpiw": 1.577047,
+          "nwinkler": 2.214264
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.777599,
+          "nmpiw": 1.250839,
+          "nwinkler": 2.597934
+        }
+      }
+    },
+    {
+      "openml_id": 44956,
+      "name": "abalone",
+      "n_rows": 4177,
+      "n_features": 8,
+      "n_categorical": 1,
+      "target_skew": 1.1141,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.2112,
+        "ExtraTrees": 0.0313,
+        "BW_RFF_KRR": 0.3927,
+        "MLP_PLE": 0.1923,
+        "XGBoost": 0.0832,
+        "LightGBM": 0.088,
+        "CatBoost": 0.0012
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.676248,
+          "rmse": 2.180078,
+          "r2": 0.542688,
+          "mae": 1.57572,
+          "nmae": 0.48878
+        },
+        "ExtraTrees": {
+          "nrmse": 0.673567,
+          "rmse": 2.171433,
+          "r2": 0.546308,
+          "mae": 1.52906,
+          "nmae": 0.474306
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.661043,
+          "rmse": 2.131058,
+          "r2": 0.563023,
+          "mae": 1.518438,
+          "nmae": 0.471011
+        },
+        "MLP_PLE": {
+          "nrmse": 0.684833,
+          "rmse": 2.207753,
+          "r2": 0.531004,
+          "mae": 1.554259,
+          "nmae": 0.482123
+        },
+        "XGBoost": {
+          "nrmse": 0.682208,
+          "rmse": 2.199289,
+          "r2": 0.534593,
+          "mae": 1.548341,
+          "nmae": 0.480287
+        },
+        "LightGBM": {
+          "nrmse": 0.690997,
+          "rmse": 2.227624,
+          "r2": 0.522523,
+          "mae": 1.582401,
+          "nmae": 0.490852
+        },
+        "CatBoost": {
+          "nrmse": 0.673236,
+          "rmse": 2.170367,
+          "r2": 0.546753,
+          "mae": 1.529625,
+          "nmae": 0.474481
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.657034,
+          "rmse": 2.118135,
+          "r2": 0.568307,
+          "mae": 1.495668,
+          "nmae": 0.463948
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.65729,
+          "rmse": 2.11896,
+          "r2": 0.56797,
+          "mae": 1.502831,
+          "nmae": 0.46617
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.655081,
+          "rmse": 2.111839,
+          "r2": 0.570869,
+          "mae": 1.500041,
+          "nmae": 0.465304
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.654904,
+          "rmse": 2.111268,
+          "r2": 0.571101,
+          "mae": 1.497365,
+          "nmae": 0.464475
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.654904,
+          "rmse": 2.111268,
+          "r2": 0.571101,
+          "mae": 1.497365,
+          "nmae": 0.464475
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.901843,
+          "nmpiw": 1.952198,
+          "nwinkler": 2.736986
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.898731,
+          "nmpiw": 2.023076,
+          "nwinkler": 3.091986
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.790998,
+          "nmpiw": 1.477911,
+          "nwinkler": 2.885722
+        }
+      }
+    },
+    {
+      "openml_id": 44971,
+      "name": "white_wine",
+      "n_rows": 4898,
+      "n_features": 11,
+      "n_categorical": 0,
+      "target_skew": 0.1558,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0026,
+        "ExtraTrees": 0.782,
+        "BW_RFF_KRR": 0.0046,
+        "MLP_PLE": 0.0,
+        "XGBoost": 0.1947,
+        "LightGBM": 0.016,
+        "CatBoost": 0.0
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.845544,
+          "rmse": 0.74877,
+          "r2": 0.285056,
+          "mae": 0.584174,
+          "nmae": 0.659675
+        },
+        "ExtraTrees": {
+          "nrmse": 0.66928,
+          "rmse": 0.592679,
+          "r2": 0.552065,
+          "mae": 0.414385,
+          "nmae": 0.467941
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.787984,
+          "rmse": 0.697798,
+          "r2": 0.37908,
+          "mae": 0.543,
+          "nmae": 0.613179
+        },
+        "MLP_PLE": {
+          "nrmse": 0.786,
+          "rmse": 0.696041,
+          "r2": 0.382204,
+          "mae": 0.535001,
+          "nmae": 0.604147
+        },
+        "XGBoost": {
+          "nrmse": 0.685892,
+          "rmse": 0.607391,
+          "r2": 0.529552,
+          "mae": 0.439364,
+          "nmae": 0.496149
+        },
+        "LightGBM": {
+          "nrmse": 0.695714,
+          "rmse": 0.616088,
+          "r2": 0.515982,
+          "mae": 0.453135,
+          "nmae": 0.5117
+        },
+        "CatBoost": {
+          "nrmse": 0.726307,
+          "rmse": 0.64318,
+          "r2": 0.472478,
+          "mae": 0.49247,
+          "nmae": 0.556119
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.706396,
+          "rmse": 0.625548,
+          "r2": 0.501005,
+          "mae": 0.476998,
+          "nmae": 0.538647
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.667629,
+          "rmse": 0.591217,
+          "r2": 0.554272,
+          "mae": 0.415552,
+          "nmae": 0.46926
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.667818,
+          "rmse": 0.591385,
+          "r2": 0.554019,
+          "mae": 0.415972,
+          "nmae": 0.469734
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.667817,
+          "rmse": 0.591384,
+          "r2": 0.55402,
+          "mae": 0.415972,
+          "nmae": 0.469734
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.667817,
+          "rmse": 0.591384,
+          "r2": 0.55402,
+          "mae": 0.415972,
+          "nmae": 0.469734
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.91813,
+          "nmpiw": 2.289429,
+          "nwinkler": 3.051794
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.915067,
+          "nmpiw": 2.329564,
+          "nwinkler": 3.104931
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.824214,
+          "nmpiw": 1.98167,
+          "nwinkler": 3.068726
+        }
+      }
+    },
+    {
+      "openml_id": 44978,
+      "name": "cpu_activity",
+      "n_rows": 8192,
+      "n_features": 21,
+      "n_categorical": 0,
+      "target_skew": -3.4167,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0008,
+        "ExtraTrees": 0.1873,
+        "BW_RFF_KRR": 0.053,
+        "MLP_PLE": 0.1347,
+        "XGBoost": 0.2113,
+        "LightGBM": 0.197,
+        "CatBoost": 0.2159
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.42145,
+          "rmse": 7.755003,
+          "r2": 0.82238,
+          "mae": 4.352176,
+          "nmae": 0.236521
+        },
+        "ExtraTrees": {
+          "nrmse": 0.126276,
+          "rmse": 2.323584,
+          "r2": 0.984054,
+          "mae": 1.635499,
+          "nmae": 0.088882
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.194115,
+          "rmse": 3.571875,
+          "r2": 0.962319,
+          "mae": 2.31702,
+          "nmae": 0.12592
+        },
+        "MLP_PLE": {
+          "nrmse": 0.128739,
+          "rmse": 2.368898,
+          "r2": 0.983426,
+          "mae": 1.751248,
+          "nmae": 0.095173
+        },
+        "XGBoost": {
+          "nrmse": 0.118458,
+          "rmse": 2.179714,
+          "r2": 0.985968,
+          "mae": 1.507188,
+          "nmae": 0.081909
+        },
+        "LightGBM": {
+          "nrmse": 0.123424,
+          "rmse": 2.271103,
+          "r2": 0.984766,
+          "mae": 1.535495,
+          "nmae": 0.083447
+        },
+        "CatBoost": {
+          "nrmse": 0.122272,
+          "rmse": 2.249895,
+          "r2": 0.98505,
+          "mae": 1.568234,
+          "nmae": 0.085226
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.135531,
+          "rmse": 2.493871,
+          "r2": 0.981631,
+          "mae": 1.773065,
+          "nmae": 0.096358
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.115555,
+          "rmse": 2.12631,
+          "r2": 0.986647,
+          "mae": 1.515668,
+          "nmae": 0.08237
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.116515,
+          "rmse": 2.14397,
+          "r2": 0.986424,
+          "mae": 1.523542,
+          "nmae": 0.082798
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.115995,
+          "rmse": 2.134403,
+          "r2": 0.986545,
+          "mae": 1.5253,
+          "nmae": 0.082893
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.115995,
+          "rmse": 2.134403,
+          "r2": 0.986545,
+          "mae": 1.5253,
+          "nmae": 0.082893
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.899414,
+          "nmpiw": 0.430979,
+          "nwinkler": 0.559722
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.908447,
+          "nmpiw": 0.371143,
+          "nwinkler": 0.52943
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.802856,
+          "nmpiw": 0.345189,
+          "nwinkler": 0.576622
+        }
+      }
+    },
+    {
+      "openml_id": 44980,
+      "name": "kin8nm",
+      "n_rows": 8192,
+      "n_features": 8,
+      "n_categorical": 0,
+      "target_skew": 0.0903,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0,
+        "ExtraTrees": 0.0414,
+        "BW_RFF_KRR": 0.0515,
+        "MLP_PLE": 0.8978,
+        "XGBoost": 0.0,
+        "LightGBM": 0.0,
+        "CatBoost": 0.0093
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.766108,
+          "rmse": 0.201939,
+          "r2": 0.413079,
+          "mae": 0.162229,
+          "nmae": 0.615459
+        },
+        "ExtraTrees": {
+          "nrmse": 0.520497,
+          "rmse": 0.137198,
+          "r2": 0.729082,
+          "mae": 0.109216,
+          "nmae": 0.414338
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.394864,
+          "rmse": 0.104082,
+          "r2": 0.844083,
+          "mae": 0.079293,
+          "nmae": 0.300818
+        },
+        "MLP_PLE": {
+          "nrmse": 0.266905,
+          "rmse": 0.070354,
+          "r2": 0.928762,
+          "mae": 0.05432,
+          "nmae": 0.206077
+        },
+        "XGBoost": {
+          "nrmse": 0.457897,
+          "rmse": 0.120697,
+          "r2": 0.790331,
+          "mae": 0.093795,
+          "nmae": 0.355835
+        },
+        "LightGBM": {
+          "nrmse": 0.445925,
+          "rmse": 0.117542,
+          "r2": 0.801151,
+          "mae": 0.091485,
+          "nmae": 0.347072
+        },
+        "CatBoost": {
+          "nrmse": 0.387944,
+          "rmse": 0.102258,
+          "r2": 0.8495,
+          "mae": 0.078856,
+          "nmae": 0.29916
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.403855,
+          "rmse": 0.106452,
+          "r2": 0.836902,
+          "mae": 0.083952,
+          "nmae": 0.318494
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.264498,
+          "rmse": 0.069719,
+          "r2": 0.930041,
+          "mae": 0.053933,
+          "nmae": 0.204608
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.369084,
+          "rmse": 0.097287,
+          "r2": 0.863777,
+          "mae": 0.074114,
+          "nmae": 0.28117
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.263746,
+          "rmse": 0.069521,
+          "r2": 0.930438,
+          "mae": 0.053754,
+          "nmae": 0.203929
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.263746,
+          "rmse": 0.069521,
+          "r2": 0.930438,
+          "mae": 0.053754,
+          "nmae": 0.203929
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.906982,
+          "nmpiw": 1.693071,
+          "nwinkler": 1.923844
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.925171,
+          "nmpiw": 0.948842,
+          "nwinkler": 1.153928
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.81189,
+          "nmpiw": 1.756709,
+          "nwinkler": 2.517439
+        }
+      }
+    },
+    {
+      "openml_id": 44981,
+      "name": "pumadyn32nh",
+      "n_rows": 8192,
+      "n_features": 32,
+      "n_categorical": 0,
+      "target_skew": -0.0505,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0,
+        "ExtraTrees": 0.5317,
+        "BW_RFF_KRR": 0.0,
+        "MLP_PLE": 0.1173,
+        "XGBoost": 0.0,
+        "LightGBM": 0.0,
+        "CatBoost": 0.351
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.918515,
+          "rmse": 0.033024,
+          "r2": 0.15633,
+          "mae": 0.026283,
+          "nmae": 0.731027
+        },
+        "ExtraTrees": {
+          "nrmse": 0.594157,
+          "rmse": 0.021362,
+          "r2": 0.646978,
+          "mae": 0.017006,
+          "nmae": 0.472987
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.917569,
+          "rmse": 0.03299,
+          "r2": 0.158067,
+          "mae": 0.026257,
+          "nmae": 0.730317
+        },
+        "MLP_PLE": {
+          "nrmse": 0.622775,
+          "rmse": 0.022391,
+          "r2": 0.612152,
+          "mae": 0.01785,
+          "nmae": 0.496475
+        },
+        "XGBoost": {
+          "nrmse": 0.614042,
+          "rmse": 0.022077,
+          "r2": 0.622952,
+          "mae": 0.017548,
+          "nmae": 0.488088
+        },
+        "LightGBM": {
+          "nrmse": 0.610905,
+          "rmse": 0.021964,
+          "r2": 0.626795,
+          "mae": 0.017468,
+          "nmae": 0.485848
+        },
+        "CatBoost": {
+          "nrmse": 0.595638,
+          "rmse": 0.021415,
+          "r2": 0.645216,
+          "mae": 0.017008,
+          "nmae": 0.473051
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.639454,
+          "rmse": 0.022991,
+          "r2": 0.591098,
+          "mae": 0.018341,
+          "nmae": 0.510139
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.59064,
+          "rmse": 0.021236,
+          "r2": 0.651144,
+          "mae": 0.016897,
+          "nmae": 0.469981
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.590161,
+          "rmse": 0.021218,
+          "r2": 0.65171,
+          "mae": 0.016879,
+          "nmae": 0.46946
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.591041,
+          "rmse": 0.02125,
+          "r2": 0.65067,
+          "mae": 0.016899,
+          "nmae": 0.470031
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.591041,
+          "rmse": 0.02125,
+          "r2": 0.65067,
+          "mae": 0.016899,
+          "nmae": 0.470031
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.894897,
+          "nmpiw": 2.28383,
+          "nwinkler": 2.837845
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.901123,
+          "nmpiw": 1.95083,
+          "nwinkler": 2.450612
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.818481,
+          "nmpiw": 1.856862,
+          "nwinkler": 2.96296
+        }
+      }
+    },
+    {
+      "openml_id": 44973,
+      "name": "grid_stability",
+      "n_rows": 10000,
+      "n_features": 12,
+      "n_categorical": 0,
+      "target_skew": 0.0187,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0,
+        "ExtraTrees": 0.0,
+        "BW_RFF_KRR": 0.0,
+        "MLP_PLE": 0.775,
+        "XGBoost": 0.0,
+        "LightGBM": 0.1345,
+        "CatBoost": 0.0905
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.595084,
+          "rmse": 0.021969,
+          "r2": 0.645875,
+          "mae": 0.017435,
+          "nmae": 0.472271
+        },
+        "ExtraTrees": {
+          "nrmse": 0.294874,
+          "rmse": 0.010886,
+          "r2": 0.913049,
+          "mae": 0.008335,
+          "nmae": 0.225789
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.257909,
+          "rmse": 0.009521,
+          "r2": 0.933483,
+          "mae": 0.007016,
+          "nmae": 0.190049
+        },
+        "MLP_PLE": {
+          "nrmse": 0.147398,
+          "rmse": 0.005442,
+          "r2": 0.978274,
+          "mae": 0.003392,
+          "nmae": 0.091879
+        },
+        "XGBoost": {
+          "nrmse": 0.21118,
+          "rmse": 0.007796,
+          "r2": 0.955403,
+          "mae": 0.00568,
+          "nmae": 0.15387
+        },
+        "LightGBM": {
+          "nrmse": 0.203597,
+          "rmse": 0.007516,
+          "r2": 0.958548,
+          "mae": 0.005505,
+          "nmae": 0.149113
+        },
+        "CatBoost": {
+          "nrmse": 0.195944,
+          "rmse": 0.007234,
+          "r2": 0.961606,
+          "mae": 0.005144,
+          "nmae": 0.139335
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.219687,
+          "rmse": 0.00811,
+          "r2": 0.951738,
+          "mae": 0.005964,
+          "nmae": 0.161538
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.14365,
+          "rmse": 0.005303,
+          "r2": 0.979365,
+          "mae": 0.003308,
+          "nmae": 0.089616
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.190652,
+          "rmse": 0.007038,
+          "r2": 0.963652,
+          "mae": 0.005033,
+          "nmae": 0.136326
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.14365,
+          "rmse": 0.005303,
+          "r2": 0.979365,
+          "mae": 0.003308,
+          "nmae": 0.089616
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.14365,
+          "rmse": 0.005303,
+          "r2": 0.979365,
+          "mae": 0.003308,
+          "nmae": 0.089616
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.9113,
+          "nmpiw": 0.761005,
+          "nwinkler": 0.960446
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.9218,
+          "nmpiw": 0.524195,
+          "nwinkler": 0.73506
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.8042,
+          "nmpiw": 1.063262,
+          "nwinkler": 1.523575
+        }
+      }
+    },
+    {
+      "openml_id": 44990,
+      "name": "brazilian_houses",
+      "n_rows": 10692,
+      "n_features": 9,
+      "n_categorical": 4,
+      "target_skew": 58.9608,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0309,
+        "ExtraTrees": 0.4212,
+        "BW_RFF_KRR": 0.0319,
+        "MLP_PLE": 0.2175,
+        "XGBoost": 0.0594,
+        "LightGBM": 0.0651,
+        "CatBoost": 0.1739
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.967164,
+          "rmse": 15942.692648,
+          "r2": 0.064593,
+          "mae": 2257.89875,
+          "nmae": 0.136976
+        },
+        "ExtraTrees": {
+          "nrmse": 0.92618,
+          "rmse": 15267.104378,
+          "r2": 0.142191,
+          "mae": 1690.54763,
+          "nmae": 0.102557
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 1.047318,
+          "rmse": 17263.934571,
+          "r2": -0.096874,
+          "mae": 4609.55727,
+          "nmae": 0.279639
+        },
+        "MLP_PLE": {
+          "nrmse": 0.95959,
+          "rmse": 15817.836614,
+          "r2": 0.079187,
+          "mae": 1775.730553,
+          "nmae": 0.107725
+        },
+        "XGBoost": {
+          "nrmse": 1.004503,
+          "rmse": 16558.187802,
+          "r2": -0.009027,
+          "mae": 1939.234401,
+          "nmae": 0.117644
+        },
+        "LightGBM": {
+          "nrmse": 0.977087,
+          "rmse": 16106.262141,
+          "r2": 0.045301,
+          "mae": 2089.092676,
+          "nmae": 0.126735
+        },
+        "CatBoost": {
+          "nrmse": 0.960409,
+          "rmse": 15831.338609,
+          "r2": 0.077615,
+          "mae": 1700.307092,
+          "nmae": 0.103149
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.955553,
+          "rmse": 15751.287006,
+          "r2": 0.086919,
+          "mae": 1916.843387,
+          "nmae": 0.116285
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.957047,
+          "rmse": 15775.92354,
+          "r2": 0.084061,
+          "mae": 2098.631349,
+          "nmae": 0.127314
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.950595,
+          "rmse": 15669.557033,
+          "r2": 0.09637,
+          "mae": 1993.418047,
+          "nmae": 0.120931
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.9553,
+          "rmse": 15747.115916,
+          "r2": 0.087403,
+          "mae": 1989.118647,
+          "nmae": 0.12067
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.9553,
+          "rmse": 15747.115916,
+          "r2": 0.087403,
+          "mae": 1989.118647,
+          "nmae": 0.12067
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.914235,
+          "nmpiw": 0.501928,
+          "nwinkler": 0.923857
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.900767,
+          "nmpiw": 0.503753,
+          "nwinkler": 1.124547
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.83829,
+          "nmpiw": 0.439089,
+          "nwinkler": 0.917411
+        }
+      }
+    },
+    {
+      "openml_id": 44969,
+      "name": "naval_propulsion_plant",
+      "n_rows": 11934,
+      "n_features": 14,
+      "n_categorical": 0,
+      "target_skew": 0.0,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0,
+        "ExtraTrees": 0.1901,
+        "BW_RFF_KRR": 0.6592,
+        "MLP_PLE": 0.0099,
+        "XGBoost": 0.0134,
+        "LightGBM": 0.1274,
+        "CatBoost": 0.0
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.414562,
+          "rmse": 0.006102,
+          "r2": 0.828138,
+          "mae": 0.004962,
+          "nmae": 0.337075
+        },
+        "ExtraTrees": {
+          "nrmse": 0.049167,
+          "rmse": 0.000724,
+          "r2": 0.997583,
+          "mae": 0.000359,
+          "nmae": 0.024357
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.040414,
+          "rmse": 0.000595,
+          "r2": 0.998367,
+          "mae": 0.000284,
+          "nmae": 0.019324
+        },
+        "MLP_PLE": {
+          "nrmse": 0.097482,
+          "rmse": 0.001435,
+          "r2": 0.990497,
+          "mae": 0.001076,
+          "nmae": 0.073066
+        },
+        "XGBoost": {
+          "nrmse": 0.068564,
+          "rmse": 0.001009,
+          "r2": 0.995299,
+          "mae": 0.000715,
+          "nmae": 0.048568
+        },
+        "LightGBM": {
+          "nrmse": 0.062629,
+          "rmse": 0.000922,
+          "r2": 0.996078,
+          "mae": 0.000665,
+          "nmae": 0.04521
+        },
+        "CatBoost": {
+          "nrmse": 0.09815,
+          "rmse": 0.001445,
+          "r2": 0.990367,
+          "mae": 0.001093,
+          "nmae": 0.074278
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.07474,
+          "rmse": 0.0011,
+          "r2": 0.994414,
+          "mae": 0.000834,
+          "nmae": 0.056654
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.045495,
+          "rmse": 0.00067,
+          "r2": 0.99793,
+          "mae": 0.00043,
+          "nmae": 0.029187
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.034529,
+          "rmse": 0.000508,
+          "r2": 0.998808,
+          "mae": 0.000266,
+          "nmae": 0.018052
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.034803,
+          "rmse": 0.000512,
+          "r2": 0.998789,
+          "mae": 0.000265,
+          "nmae": 0.01797
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.034803,
+          "rmse": 0.000512,
+          "r2": 0.998789,
+          "mae": 0.000265,
+          "nmae": 0.01797
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.887129,
+          "nmpiw": 0.172885,
+          "nwinkler": 0.225721
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.921485,
+          "nmpiw": 0.080141,
+          "nwinkler": 0.142058
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.852271,
+          "nmpiw": 0.617453,
+          "nwinkler": 0.703178
+        }
+      }
+    },
+    {
+      "openml_id": 44983,
+      "name": "miami_housing",
+      "n_rows": 13932,
+      "n_features": 15,
+      "n_categorical": 0,
+      "target_skew": 3.2155,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0,
+        "ExtraTrees": 0.0019,
+        "BW_RFF_KRR": 0.0131,
+        "MLP_PLE": 0.0991,
+        "XGBoost": 0.2811,
+        "LightGBM": 0.1856,
+        "CatBoost": 0.4192
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.552924,
+          "rmse": 175389.453145,
+          "r2": 0.694275,
+          "mae": 113832.899296,
+          "nmae": 0.358864
+        },
+        "ExtraTrees": {
+          "nrmse": 0.290343,
+          "rmse": 92097.632115,
+          "r2": 0.915701,
+          "mae": 43432.335896,
+          "nmae": 0.136923
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.320496,
+          "rmse": 101662.419894,
+          "r2": 0.897282,
+          "mae": 55852.498574,
+          "nmae": 0.176078
+        },
+        "MLP_PLE": {
+          "nrmse": 0.296456,
+          "rmse": 94036.809617,
+          "r2": 0.912114,
+          "mae": 47819.738875,
+          "nmae": 0.150754
+        },
+        "XGBoost": {
+          "nrmse": 0.264773,
+          "rmse": 83987.026935,
+          "r2": 0.929895,
+          "mae": 41303.628797,
+          "nmae": 0.130212
+        },
+        "LightGBM": {
+          "nrmse": 0.266523,
+          "rmse": 84542.091778,
+          "r2": 0.928965,
+          "mae": 42325.255507,
+          "nmae": 0.133433
+        },
+        "CatBoost": {
+          "nrmse": 0.260588,
+          "rmse": 82659.3671,
+          "r2": 0.932094,
+          "mae": 42576.723295,
+          "nmae": 0.134225
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.278746,
+          "rmse": 88419.006933,
+          "r2": 0.922301,
+          "mae": 45477.602986,
+          "nmae": 0.143371
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.258071,
+          "rmse": 81860.927776,
+          "r2": 0.933399,
+          "mae": 41090.403492,
+          "nmae": 0.12954
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.257806,
+          "rmse": 81776.837846,
+          "r2": 0.933536,
+          "mae": 41102.637324,
+          "nmae": 0.129578
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.258198,
+          "rmse": 81901.307187,
+          "r2": 0.933334,
+          "mae": 41096.45464,
+          "nmae": 0.129559
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.258198,
+          "rmse": 81901.307187,
+          "r2": 0.933334,
+          "mae": 41096.45464,
+          "nmae": 0.129559
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.897143,
+          "nmpiw": 0.635165,
+          "nwinkler": 0.900924
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.909633,
+          "nmpiw": 0.595724,
+          "nwinkler": 1.224761
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.827591,
+          "nmpiw": 0.584771,
+          "nwinkler": 0.95865
+        }
+      }
+    },
+    {
+      "openml_id": 45012,
+      "name": "fifa",
+      "n_rows": 19178,
+      "n_features": 28,
+      "n_categorical": 1,
+      "target_skew": 6.4722,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0009,
+        "ExtraTrees": 0.1845,
+        "BW_RFF_KRR": 0.0026,
+        "MLP_PLE": 0.0584,
+        "XGBoost": 0.2453,
+        "LightGBM": 0.0907,
+        "CatBoost": 0.4176
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.783162,
+          "rmse": 15247.896155,
+          "r2": 0.386658,
+          "mae": 8129.494527,
+          "nmae": 0.417547
+        },
+        "ExtraTrees": {
+          "nrmse": 0.471037,
+          "rmse": 9170.927193,
+          "r2": 0.778124,
+          "mae": 3998.034876,
+          "nmae": 0.205347
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.565316,
+          "rmse": 11006.522397,
+          "r2": 0.680417,
+          "mae": 5437.988342,
+          "nmae": 0.279306
+        },
+        "MLP_PLE": {
+          "nrmse": 0.520853,
+          "rmse": 10140.842304,
+          "r2": 0.728712,
+          "mae": 4373.161461,
+          "nmae": 0.224614
+        },
+        "XGBoost": {
+          "nrmse": 0.461251,
+          "rmse": 8980.410441,
+          "r2": 0.787247,
+          "mae": 3847.830584,
+          "nmae": 0.197632
+        },
+        "LightGBM": {
+          "nrmse": 0.470432,
+          "rmse": 9159.15124,
+          "r2": 0.778694,
+          "mae": 3897.853961,
+          "nmae": 0.200201
+        },
+        "CatBoost": {
+          "nrmse": 0.460071,
+          "rmse": 8957.43614,
+          "r2": 0.788334,
+          "mae": 3890.13828,
+          "nmae": 0.199805
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.477822,
+          "rmse": 9303.043417,
+          "r2": 0.771686,
+          "mae": 4210.09228,
+          "nmae": 0.216239
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.459675,
+          "rmse": 8949.725098,
+          "r2": 0.788699,
+          "mae": 3849.15033,
+          "nmae": 0.1977
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.459972,
+          "rmse": 8955.510792,
+          "r2": 0.788425,
+          "mae": 3854.508695,
+          "nmae": 0.197975
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.459679,
+          "rmse": 8949.792787,
+          "r2": 0.788695,
+          "mae": 3848.727547,
+          "nmae": 0.197678
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.459679,
+          "rmse": 8949.792787,
+          "r2": 0.788695,
+          "mae": 3848.727547,
+          "nmae": 0.197678
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.897174,
+          "nmpiw": 0.718387,
+          "nwinkler": 1.1763
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.900876,
+          "nmpiw": 1.033406,
+          "nwinkler": 2.259433
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.832256,
+          "nmpiw": 0.720767,
+          "nwinkler": 1.13501
+        }
+      }
+    },
+    {
+      "openml_id": 44977,
+      "name": "california_housing",
+      "n_rows": 20640,
+      "n_features": 8,
+      "n_categorical": 0,
+      "target_skew": 0.9778,
+      "fold_tt_modes": [
+        "identity",
+        "identity",
+        "identity",
+        "identity",
+        "identity"
+      ],
+      "dominant_tt_mode": "identity",
+      "mean_weights": {
+        "Ridge": 0.0,
+        "ExtraTrees": 0.0,
+        "BW_RFF_KRR": 0.0,
+        "MLP_PLE": 0.2055,
+        "XGBoost": 0.2675,
+        "LightGBM": 0.5271,
+        "CatBoost": 0.0
+      },
+      "metrics": {
+        "Ridge": {
+          "nrmse": 0.589184,
+          "rmse": 67987.652292,
+          "r2": 0.652862,
+          "mae": 49821.183357,
+          "nmae": 0.431753
+        },
+        "ExtraTrees": {
+          "nrmse": 0.454039,
+          "rmse": 52392.850009,
+          "r2": 0.793849,
+          "mae": 34959.262505,
+          "nmae": 0.302959
+        },
+        "BW_RFF_KRR": {
+          "nrmse": 0.480607,
+          "rmse": 55458.593303,
+          "r2": 0.769017,
+          "mae": 38603.649741,
+          "nmae": 0.334541
+        },
+        "MLP_PLE": {
+          "nrmse": 0.430664,
+          "rmse": 49695.580721,
+          "r2": 0.814528,
+          "mae": 32949.363453,
+          "nmae": 0.285541
+        },
+        "XGBoost": {
+          "nrmse": 0.396905,
+          "rmse": 45800.01491,
+          "r2": 0.842466,
+          "mae": 30251.764753,
+          "nmae": 0.262163
+        },
+        "LightGBM": {
+          "nrmse": 0.395294,
+          "rmse": 45614.125307,
+          "r2": 0.843742,
+          "mae": 30206.743755,
+          "nmae": 0.261773
+        },
+        "CatBoost": {
+          "nrmse": 0.40842,
+          "rmse": 47128.7925,
+          "r2": 0.833193,
+          "mae": 31505.180973,
+          "nmae": 0.273025
+        },
+        "Abl_EqualBlend": {
+          "nrmse": 0.415695,
+          "rmse": 47968.168706,
+          "r2": 0.827198,
+          "mae": 32126.602537,
+          "nmae": 0.278411
+        },
+        "Abl_NoSpectral": {
+          "nrmse": 0.391495,
+          "rmse": 45175.67609,
+          "r2": 0.846732,
+          "mae": 29784.482693,
+          "nmae": 0.258114
+        },
+        "Abl_NoPLE": {
+          "nrmse": 0.39324,
+          "rmse": 45377.125846,
+          "r2": 0.845362,
+          "mae": 29976.981432,
+          "nmae": 0.259782
+        },
+        "Abl_NoTargetTransform": {
+          "nrmse": 0.391495,
+          "rmse": 45175.67596,
+          "r2": 0.846732,
+          "mae": 29784.482589,
+          "nmae": 0.258114
+        },
+        "BW_TABREG_PRISM": {
+          "nrmse": 0.391495,
+          "rmse": 45175.67596,
+          "r2": 0.846732,
+          "mae": 29784.482589,
+          "nmae": 0.258114
+        }
+      },
+      "intervals": {
+        "CQR_PRISM": {
+          "coverage": 0.897674,
+          "nmpiw": 1.194462,
+          "nwinkler": 1.681261
+        },
+        "HomoConformal_PRISM": {
+          "coverage": 0.90751,
+          "nmpiw": 1.195449,
+          "nwinkler": 1.894778
+        },
+        "RawQuantile_LGBM": {
+          "coverage": 0.852471,
+          "nmpiw": 1.130264,
+          "nwinkler": 1.735823
+        }
+      }
+    }
+  ]
+}

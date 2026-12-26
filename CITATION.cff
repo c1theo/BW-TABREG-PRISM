@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BW-TABREG-PRISM in your research or commercial systems, please cite this work."
+title: "BW-TABREG-PRISM: Commercial-Safe Multi-Family Nested Regression Stacking, Exact LOO Spectral Kernel Fusion, Piecewise-Linear Tabular ResNet, and Heteroscedastic Conformalized Quantile Regression on Official OpenML-CTR23"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-26"
+url: "https://github.com/c1theo/BW-TABREG-PRISM"
+license: "MIT"

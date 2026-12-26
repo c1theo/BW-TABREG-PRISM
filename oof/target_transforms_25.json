@@ -1,0 +1,277 @@
+{
+  "44962": {
+    "name": "forest_fires",
+    "skew": 12.8469,
+    "fold_modes": [
+      "signed_log",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44967": {
+    "name": "student_performance_por",
+    "skew": -0.9129,
+    "fold_modes": [
+      "identity",
+      "signed_log",
+      "identity",
+      "identity",
+      "signed_log"
+    ]
+  },
+  "44960": {
+    "name": "energy_efficiency",
+    "skew": 0.3604,
+    "fold_modes": [
+      "identity",
+      "yeo_johnson",
+      "yeo_johnson",
+      "yeo_johnson",
+      "yeo_johnson"
+    ]
+  },
+  "44994": {
+    "name": "cars",
+    "skew": 1.5758,
+    "fold_modes": [
+      "yeo_johnson",
+      "yeo_johnson",
+      "yeo_johnson",
+      "yeo_johnson",
+      "yeo_johnson"
+    ]
+  },
+  "44970": {
+    "name": "QSAR_fish_toxicity",
+    "skew": 0.2521,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44959": {
+    "name": "concrete_compressive_strength",
+    "skew": 0.4169,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44965": {
+    "name": "geographical_origin_of_music",
+    "skew": -0.991,
+    "fold_modes": [
+      "yeo_johnson",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44966": {
+    "name": "solar_flare",
+    "skew": 3.9529,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44987": {
+    "name": "socmob",
+    "skew": 4.435,
+    "fold_modes": [
+      "signed_log",
+      "signed_log",
+      "signed_log",
+      "signed_log",
+      "signed_log"
+    ]
+  },
+  "41021": {
+    "name": "Moneyball",
+    "skew": 0.1745,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44957": {
+    "name": "airfoil_self_noise",
+    "skew": -0.419,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44972": {
+    "name": "red_wine",
+    "skew": 0.2178,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44958": {
+    "name": "auction_verification",
+    "skew": 1.5034,
+    "fold_modes": [
+      "identity",
+      "signed_log",
+      "signed_log",
+      "signed_log",
+      "identity"
+    ]
+  },
+  "45402": {
+    "name": "space_ga",
+    "skew": -1.0202,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44956": {
+    "name": "abalone",
+    "skew": 1.1141,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44971": {
+    "name": "white_wine",
+    "skew": 0.1558,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44978": {
+    "name": "cpu_activity",
+    "skew": -3.4167,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44980": {
+    "name": "kin8nm",
+    "skew": 0.0903,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44981": {
+    "name": "pumadyn32nh",
+    "skew": -0.0505,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44973": {
+    "name": "grid_stability",
+    "skew": 0.0187,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44990": {
+    "name": "brazilian_houses",
+    "skew": 58.9608,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44969": {
+    "name": "naval_propulsion_plant",
+    "skew": 0.0,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44983": {
+    "name": "miami_housing",
+    "skew": 3.2155,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "45012": {
+    "name": "fifa",
+    "skew": 6.4722,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  },
+  "44977": {
+    "name": "california_housing",
+    "skew": 0.9778,
+    "fold_modes": [
+      "identity",
+      "identity",
+      "identity",
+      "identity",
+      "identity"
+    ]
+  }
+}
